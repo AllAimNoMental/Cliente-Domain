@@ -12,7 +12,7 @@ namespace CompanyManagement.Models
         public string Email;
         public Guid ID;
         DateTime CreateOn;
-        private bool IsActive;
+        public bool IsActive { get; private set; }
 
     
         public Client(string name, string email)
